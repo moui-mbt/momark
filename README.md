@@ -9,4 +9,4 @@ The full MoMark documentation lives in
 truth for the MoonBit/Chinese-friendly README rendering; the mooncakes.io
 docs use the same content.
 
-Source: https://github.com/wzzc-dev/MoMark
+Source: https://github.com/moui-mbt/momark
